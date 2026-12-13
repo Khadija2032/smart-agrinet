@@ -11,8 +11,9 @@ Plateforme de supervision agricole IoT basée sur une architecture microservices
 - **Module :** Systèmes Répartis et Distribués — Master d'Excellence (IL, ADIA & IISE), Université Ibn Zohr, Faculté des Sciences d'Agadir
 - **Catégorie & Sujet :** Catégorie A — Projet 3 : Plateforme de supervision de données IoT (Domaine agricole)
 - **Membres :**
-  - **Khadija BOUSKOUR** (`Khadija2032`) — Architecture distribuée, contrats JSON Schema, microservices (`device`, `ingestion`, `analysis`, `alert`, `monitoring`, `api_gateway`), Dashboard web, Docker Compose, scripts d'expérimentation & documentation
-  - *[Ajouter les coéquipiers et leurs rôles le cas échéant]*
+  - **Khadija BOUSKOUR** (`Khadija2032`)
+  -  ** Ghita EL BOUHALI **
+  - ** Khawla ALHAWARI **
 
 ## Livrables documentaires & Résultats
 
