@@ -12,8 +12,8 @@ Plateforme de supervision agricole IoT basée sur une architecture microservices
 - **Catégorie & Sujet :** Catégorie A — Projet 3 : Plateforme de supervision de données IoT (Domaine agricole)
 - **Membres :**
   - **Khadija BOUSKOUR** (`Khadija2032`)
-- ** 𝐆𝐡𝐢𝐭𝐚 𝐄𝐋 𝐁𝐎𝐔𝐇𝐀𝐋𝐈 **
- - ** 𝐊𝐡𝐚𝐰𝐥𝐚 𝐀𝐋𝐇𝐀𝐖𝐀𝐑𝐈 **
+  -** 𝐆𝐡𝐢𝐭𝐚 𝐄𝐋 𝐁𝐎𝐔𝐇𝐀𝐋𝐈 **
+  -** 𝐊𝐡𝐚𝐰𝐥𝐚 𝐀𝐋𝐇𝐀𝐖𝐀𝐑𝐈 **
 
 ## Livrables documentaires & Résultats
 
