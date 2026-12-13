@@ -15,7 +15,7 @@ Plateforme de supervision agricole IoT basée sur une architecture microservices
 
 ## Livrables documentaires & Résultats
 
-- **Rapport technique (≤ 20 pages) :** [`docs/rapport.pdf`](docs/rapport.pdf) (source HTML : [`docs/rapport_source.html`](docs/rapport_source.html))
+- **Rapport technique (≤ 20 pages) :** [`docs/report_en_final.pdf) 
 - **Présentation de soutenance (11 slides) :** [`docs/presentation.pdf`](docs/presentation.pdf) (source HTML : [`docs/presentation_source.html`](docs/presentation_source.html))
 - **Résultats expérimentaux (charge & panne) :** [`docs/experiments/benchmark_summary.md`](docs/experiments/benchmark_summary.md), [`docs/experiments/panne_report.md`](docs/experiments/panne_report.md), [`docs/experiments/performance_charts.svg`](docs/experiments/performance_charts.svg)
 
